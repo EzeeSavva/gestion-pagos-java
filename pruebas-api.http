@@ -1,0 +1,26 @@
+### 1. Ver todos los usuarios
+GET http://localhost:8080/usuarios
+
+### 2. Crear al Usuario Ezequiel
+POST http://localhost:8080/usuarios
+Content-Type: application/json
+
+{
+  "nombre": "Ezequiel",
+  "email": "eze@utn.edu.ar"
+}
+
+### 3. Cargar 1500 pesos al Usuario con ID 1
+PUT http://localhost:8080/usuarios/1/cargar?monto=1500
+
+### 4. Crear al Usuario Pepito
+POST http://localhost:8080/usuarios
+Content-Type: application/json
+
+{
+  "nombre": "Pepito",
+  "email": "pepito@utn.edu.ar"
+}
+
+### 5. Transferencia de ID 1 a ID 2
+PUT http://localhost:8080/usuarios/transferir?desde=1&hacia=2&monto=500
